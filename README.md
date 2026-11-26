@@ -82,7 +82,7 @@ En mode « produits générés au hasard », le budget (85 % du coût de la dema
 | `test_modele.py` | 8 tests, dont le cas à 2 produits résolu à la main |
 | `test_streamlit.py` | 2 tests de l'interface Streamlit en mode aléatoire (il faut Streamlit) |
 | `figures.py` | crée les graphiques du rapport (il faut matplotlib) |
-| `rapport/rapport.pdf` | le dossier rédigé (20 pages), avec sa source `rapport.tex` |
+| `rapport/rapport.pdf` | le dossier , avec sa source `rapport.tex` |
 
 Pour lancer les tests :
 
